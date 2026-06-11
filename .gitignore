@@ -1,0 +1,69 @@
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Config Files (sensitive)
+config/database.php
+
+# Upload Files
+uploads/*
+!uploads/.htaccess
+!uploads/index.php
+
+# Logs
+*.log
+error_log
+php_errors.log
+
+# Temporary Files
+*.tmp
+*.temp
+*.cache
+
+# Backup Files
+*.bak
+*.backup
+*.sql.gz
+*.sql.zip
+
+# System Info (remove in production)
+info.php
+
+# Node Modules (if using npm)
+node_modules/
+package-lock.json
+
+# Composer (if using)
+vendor/
+composer.lock
+
+# Environment Files
+.env
+.env.local
+.env.production
+
+# Database Dumps
+*.sql
+!database.sql
+
+# Session Files
+sessions/
+
+# Cache
+cache/
+*.cache
+
+# Test Files
+tests/
+phpunit.xml
+.phpunit.result.cache

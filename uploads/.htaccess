@@ -1,0 +1,14 @@
+# Protect uploads directory
+Options -Indexes
+
+# Allow only specific file types
+<FilesMatch "\.(csv)$">
+    Order allow,deny
+    Allow from all
+</FilesMatch>
+
+# Deny access to PHP files
+<FilesMatch "\.php$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
